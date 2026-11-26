@@ -22,7 +22,8 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-argument-parser", from: "1.2.0"),
         .package(url: "https://github.com/huggingface/swift-transformers", from: "1.1.6"),
         .package(url: "https://github.com/jpsim/Yams", from: "5.1.0"),
-        .package(url: "https://github.com/nanguoyu/swift-mlx-profiler", branch: "vasa-macos14"),
+        // irllabs' copy of nanguoyu/swift-mlx-profiler (branch vasa-macos14), pinned for Kidwiz Kollage.
+        .package(url: "https://github.com/irllabs/swift-mlx-profiler", revision: "82eb03f594d8a4f691d1ad5ed50e52c72cbf0ff3"),
     ],
     targets: [
         // MARK: - Libraries
